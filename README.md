@@ -7,7 +7,7 @@ A small static site for browsing the Christmas beers (*jólabjórar*) sold by V�
 - Free-text search across name, producer and description
 - Filters by beer type, producer and country of origin
 - Sorting by name, price, ABV, country or producer, ascending or descending
-- Availability filter for the Akranes, Keflavík (Reykjanesbær), Selfoss and Vestmannaeyjar stores
+- Availability filter for the Akranes, Keflavík (Reykjanesbær), Selfoss, Vestmannaeyjar and Egilsstaðir stores. All five are checked on load, and only beers stocked in every checked store are shown.
 - One card per product, with an image, tasting notes, price and a link to the product page on vinbudin.is
 
 ## Running it

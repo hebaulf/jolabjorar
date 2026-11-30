@@ -13,7 +13,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30871_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30871/"
@@ -32,7 +33,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/62422_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=62422/"
@@ -51,7 +53,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/28415_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=28415/"
@@ -70,7 +73,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/25945_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=25945/"
@@ -89,7 +93,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29805_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29805/"
@@ -108,7 +113,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26483_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26483/"
@@ -127,7 +133,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63165_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63165/"
@@ -146,7 +153,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26685_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26685/"
@@ -165,7 +173,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/21984_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=21984/"
@@ -184,7 +193,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29793_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29793/"
@@ -203,7 +213,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63040_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63040/"
@@ -222,7 +233,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31752_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31752/"
@@ -241,7 +253,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/13791_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=13791/"
@@ -260,7 +273,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/09452_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=09452/"
@@ -279,7 +293,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63161_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63161/"
@@ -298,7 +313,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26504_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26504/"
@@ -317,7 +333,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30643_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30643/"
@@ -336,7 +353,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/23597_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=23597/"
@@ -355,7 +373,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/17489_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=17489/"
@@ -374,7 +393,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29813_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29813/"
@@ -393,7 +413,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26263_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26263/"
@@ -412,7 +433,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31667_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31667/"
@@ -431,7 +453,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/20716_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=20716/"
@@ -450,7 +473,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/07499_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=07499/"
@@ -469,7 +493,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/09483_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=09483/"
@@ -488,7 +513,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31037_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31037/"
@@ -507,7 +533,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30620_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30620/"
@@ -526,7 +553,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/28790_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=28790/"
@@ -545,7 +573,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/25399_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=25399/"
@@ -564,7 +593,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/25402_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=25402/"
@@ -583,7 +613,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/03590_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=03590/"
@@ -602,7 +633,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31413_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31413/"
@@ -621,7 +653,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26170_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26170/"
@@ -640,7 +673,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31696_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31696/"
@@ -659,7 +693,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27285_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27285/"
@@ -678,7 +713,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/24442_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=24442/"
@@ -697,7 +733,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29804_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29804/"
@@ -716,7 +753,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63039_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63039/"
@@ -735,7 +773,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29988_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29988/"
@@ -754,7 +793,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/32121_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=32121/"
@@ -773,7 +813,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30110_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30110/"
@@ -792,7 +833,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30874_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30874/"
@@ -811,7 +853,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26238_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26238/"
@@ -830,7 +873,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/62421_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=62421/"
@@ -849,7 +893,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31386_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31386/"
@@ -868,7 +913,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/21286_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=21286/"
@@ -887,7 +933,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27682_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27682/"
@@ -906,7 +953,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/28796_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=28796/"
@@ -925,7 +973,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/22875_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=22875/"
@@ -944,7 +993,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/05479_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=05479/"
@@ -963,7 +1013,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31954_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31954/"
@@ -982,7 +1033,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31794_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31794/"
@@ -1001,7 +1053,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/26259_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=26259/"
@@ -1020,7 +1073,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31697_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31697/"
@@ -1039,7 +1093,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27736_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27736/"
@@ -1058,7 +1113,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29035_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29035/"
@@ -1077,7 +1133,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/22080_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=22080/"
@@ -1096,7 +1153,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/14801_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=14801/"
@@ -1115,7 +1173,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/25398_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=25398/"
@@ -1134,7 +1193,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/03587_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=03587/"
@@ -1153,7 +1213,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/28823_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=28823/"
@@ -1172,7 +1233,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30723_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30723/"
@@ -1191,7 +1253,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/20821_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=20821/"
@@ -1210,7 +1273,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27724_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27724/"
@@ -1229,7 +1293,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29802_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29802/"
@@ -1248,7 +1313,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/31690_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=31690/"
@@ -1267,7 +1333,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/10793_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=10793/"
@@ -1286,7 +1353,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27520_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27520/"
@@ -1305,7 +1373,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/24479_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=24479/"
@@ -1324,7 +1393,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/32122_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=32122/"
@@ -1343,7 +1413,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/17471_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=17471/"
@@ -1362,7 +1433,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29809_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29809/"
@@ -1381,7 +1453,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63115_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63115/"
@@ -1400,7 +1473,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/22261_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=22261/"
@@ -1419,7 +1493,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/20095_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=20095/"
@@ -1438,7 +1513,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27714_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27714/"
@@ -1457,7 +1533,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/22027_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=22027/"
@@ -1476,7 +1553,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/29787_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=29787/"
@@ -1495,7 +1573,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27709_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27709/"
@@ -1514,7 +1593,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": true,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/30229_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=30229/"
@@ -1533,7 +1613,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/63168_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=63168/"
@@ -1552,7 +1633,8 @@ window.beers = [
       "Akranes": true,
       "Keflavík": true,
       "Selfoss": true,
-      "Vestmannaeyjar": true
+      "Vestmannaeyjar": true,
+      "Egilsstaðir": true
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/27284_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=27284/"
@@ -1571,7 +1653,8 @@ window.beers = [
       "Akranes": false,
       "Keflavík": false,
       "Selfoss": false,
-      "Vestmannaeyjar": false
+      "Vestmannaeyjar": false,
+      "Egilsstaðir": false
     },
     "image": "https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/25808_r.jpg",
     "source": "https://www.vinbudin.is/desktopdefault.aspx/tabid-54/?productid=25808/"

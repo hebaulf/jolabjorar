@@ -32,7 +32,7 @@ async function load(id) {
     description: find(html, /class="hidden entire-text">\s*<p>([\s\S]*?)<\/p>/),
     category: find(html, /<span class="category">([\s\S]*?)<\/span>/),
     type: [...html.matchAll(/<span class="text(?: taste2)?">([\s\S]*?)<\/span>/g)].map(m => decode(m[1]).replace(/^-\s*/, '')).join(' — '),
-    availability: { Akranes: html.includes('>Akranesi<'), Keflavík: html.includes('>Reykjanesbæ<'), Selfoss: html.includes('>Selfossi<'), Vestmannaeyjar: html.includes('>Vestmannaeyjum<') },
+    availability: { Akranes: html.includes('>Akranesi<'), Keflavík: html.includes('>Reykjanesbæ<'), Selfoss: html.includes('>Selfossi<'), Vestmannaeyjar: html.includes('>Vestmannaeyjum<'), Egilsstaðir: html.includes('>Egilsstöðum<') },
     image: `https://www.vinbudin.is/Portaldata/1/Resources/vorumyndir/medium/${id}_r.jpg`,
     source: url
   };
