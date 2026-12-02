@@ -7,7 +7,7 @@ window.lightBeers = [
     "abv": "0,5",
     "country": "Danmörk",
     "producer": "Svaneke Bryghus",
-    "description": "Jólabjór, 500 ml.",
+    "description": "Óáfengur jólabjór úr Don't Worry-línu Svaneke Bryghus á Borgundarhólmi. Línan er lífrænt brugguð og gerjuð með sérstöku geri sem myndar nær ekkert áfengi. 500 ml.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -35,7 +35,7 @@ window.lightBeers = [
     "abv": "0,5",
     "country": "Danmörk",
     "producer": "Bryggeri Skovlyst",
-    "description": "Jólabjór (léttöl), 500 ml.",
+    "description": "Dökkgyllt áfengislaust jólaöl, bruggað með þýskum Perle-humlum og náttúrulegum appelsínu- og einiberjakjarna sem gefur létt kryddaðan og blómlegan humlakeim. 500 ml.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -63,7 +63,7 @@ window.lightBeers = [
     "abv": "1,9",
     "country": "Danmörk",
     "producer": "Royal Unibrew (Ceres)",
-    "description": "Hvítöl í dós, 330 ml.",
+    "description": "Hefðbundið danskt hvítöl (hvidtøl), sætt maltöl með örlitlum viðbættum sykri. Ferskt og fyllt með sætum undirtóni. 330 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -91,7 +91,7 @@ window.lightBeers = [
     "abv": "0,5",
     "country": "Danmörk",
     "producer": "Åben",
-    "description": "Áfengislaus jóla-IPA í dós, 330 ml.",
+    "description": "Áfengislaus jóla-IPA frá Åben í Kolding. Grunnútgáfan, X, einkennist af hitabeltisávöxtum, örlitlum kvoðukeim og ferskri límónu, með humlum í góðu jafnvægi. 330 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -119,7 +119,7 @@ window.lightBeers = [
     "abv": "0,5",
     "country": "Danmörk",
     "producer": "Fur Bryghus",
-    "description": "Áfengislaust jólaöl, 500 ml.",
+    "description": "Áfengislaust jólaöl með léttsætu og fylltu bragði og ferskri beiskju frá humlunum. Hentar vel með dönsku jólahlaðborði. 500 ml.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -147,7 +147,7 @@ window.lightBeers = [
     "abv": "0,3",
     "country": "Danmörk",
     "producer": "Herslev Bryghus",
-    "description": "Lífrænn jólabjór í dós, 440 ml.",
+    "description": "Lífrænn jólabjór frá Herslev Bryghus. Ferskur og örlítið súr ilmur, bragð sem minnir á øllebrød (danskan rúgbrauðsgraut) og sætt eftirbragð. 440 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -174,8 +174,8 @@ window.lightBeers = [
     "price": 429,
     "abv": "0,5",
     "country": "Danmörk",
-    "producer": "Royal Unibrew (Anarkist)",
-    "description": "Hazy jóla-IPA í dós, 440 ml.",
+    "producer": "Theodor Schiøtz Brewing Company (Royal Unibrew)",
+    "description": "Skýjaður áfengislaus jóla-IPA, fylltur og ávaxtaríkur með mjúkum malt- og sítruskeim. Nectaron-humlar gefa ferskan keim af nektarínum og apríkósum. 440 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -203,7 +203,7 @@ window.lightBeers = [
     "abv": "",
     "country": "Ísland",
     "producer": "Malbygg",
-    "description": "Léttur jóla-IPA með blómlegu humlabragði og engifer. Vegan. Dós, 440 ml.",
+    "description": "Léttur jóla-IPA með blómlegu humlabragði og engifer. Vegan. 440 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -231,7 +231,7 @@ window.lightBeers = [
     "abv": "0,5",
     "country": "Noregur",
     "producer": "Lervig Aktiebryggeri",
-    "description": "Léttöl í dós, 330 ml.",
+    "description": "Áfengislaust jólaöl með maltríkum, dökkristuðum og krydduðum keim eins og hefðbundnir jólabjórar, bragðbætt með kanil. 330 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
@@ -256,10 +256,10 @@ window.lightBeers = [
     "name": "To Øl Implosion Xmas",
     "chain": "Krónan",
     "price": 299,
-    "abv": "0,3",
+    "abv": "0,5",
     "country": "Danmörk",
     "producer": "To Øl",
-    "description": "Jólabjór (léttöl) í dós, 330 ml.",
+    "description": "Áfengislaus amber lager, maltríkari jólaútgáfa af Implosion-línunni. Stökkur og auðdrekkanlegur með fíngerðum jurta- og blómakeim. Hentar með jólamat. 330 ml dós.",
     "category": "Bjór",
     "type": "",
     "availability": {
