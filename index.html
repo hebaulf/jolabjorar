@@ -11,8 +11,12 @@
       <header>
         <p class="eyebrow">JÓLIN 2026</p>
         <h1>Jólabjórar</h1>
-        <p>Leitaðu, síaðu og berðu saman úrval Vínbúðarinnar.</p>
+        <p id="intro">Leitaðu, síaðu og berðu saman úrval Vínbúðarinnar.</p>
       </header>
+      <nav class="tabs" aria-label="Vöruflokkar">
+        <a class="tab active" data-tab="jolabjorar" href="#jolabjorar">Jólabjórar</a>
+        <a class="tab" data-tab="lettol" href="#lettol">Léttöl</a>
+      </nav>
       <section class="controls" aria-label="Síur og röðun">
         <label>Leita<input id="search" type="search" placeholder="Nafn, framleiðandi eða lýsing" /></label>
         <label>Tegund<select id="type"><option value="">Allar tegundir</option></select></label>
@@ -22,12 +26,12 @@
           <option value="name">Stafrófsröð</option><option value="price">Verði</option><option value="abv">Prósentu</option><option value="country">Landi</option><option value="producer">Framleiðanda</option>
         </select></label>
         <button id="direction" aria-label="Snúa röðun við">↑</button>
-        <fieldset class="availability"><legend>Fæst í</legend><label><input class="place" type="checkbox" value="Akranes" checked /> Akranesi</label><label><input class="place" type="checkbox" value="Keflavík" checked /> Keflavík</label><label><input class="place" type="checkbox" value="Selfoss" checked /> Selfossi</label><label><input class="place" type="checkbox" value="Vestmannaeyjar" checked /> Vestmannaeyjum</label><label><input class="place" type="checkbox" value="Egilsstaðir" checked /> Egilsstöðum</label></fieldset>
+        <fieldset id="stores" class="availability"><legend>Fæst í</legend><label id="chain-label" class="chain" hidden>Verslun<select id="chain"><option value="">Allar verslanir</option></select></label></fieldset>
       </section>
       <p id="count" class="count"></p>
       <section id="cards" class="cards" aria-live="polite"></section>
     </main>
     <template id="card-template"><article class="card"><a class="image-link" target="_blank" rel="noreferrer"><img loading="lazy" /></a><div class="card-body"><div class="topline"><span class="country"></span><span class="abv"></span></div><h2></h2><p class="producer"></p><p class="type"></p><p class="description"></p><div class="stores"></div><div class="bottom"><strong class="price"></strong><a class="source" target="_blank" rel="noreferrer">Vörusíða ↗</a></div></div></article></template>
-    <script src="data.js"></script><script src="app.js"></script>
+    <script src="data.js"></script><script src="data-lettol.js"></script><script src="app.js"></script>
   </body>
 </html>
