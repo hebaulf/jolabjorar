@@ -72,27 +72,31 @@ function setUpStores() {
   }
 }
 
+// A small heading with a row of pills under it, green (ok) or gray.
+function pillGroup(label, names, ok) {
+  const group = document.createElement('div');
+  group.className = 'stock-group';
+  const heading = document.createElement('p');
+  heading.className = 'stock-label';
+  heading.textContent = label;
+  const pills = document.createElement('div');
+  pills.className = 'pills';
+  pills.append(...names.map(name => {
+    const pill = document.createElement('span');
+    pill.className = `pill ${ok ? 'pill-in' : 'pill-out'}`;
+    pill.textContent = name;
+    return pill;
+  }));
+  group.append(heading, pills);
+  return group;
+}
+
 // Two groups: stores that have the beer, then stores that don't. Empty groups are left out.
 function stockGroups(availability = {}) {
   const entries = Object.entries(availability);
   return [['Til á lager', true], ['Ekki til á lager', false]].flatMap(([label, ok]) => {
     const places = entries.filter(([, has]) => has === ok).map(([place]) => place);
-    if (!places.length) return [];
-    const group = document.createElement('div');
-    group.className = 'stock-group';
-    const heading = document.createElement('p');
-    heading.className = 'stock-label';
-    heading.textContent = label;
-    const pills = document.createElement('div');
-    pills.className = 'pills';
-    pills.append(...places.map(place => {
-      const pill = document.createElement('span');
-      pill.className = `pill ${ok ? 'pill-in' : 'pill-out'}`;
-      pill.textContent = place;
-      return pill;
-    }));
-    group.append(heading, pills);
-    return [group];
+    return places.length ? [pillGroup(label, places, ok)] : [];
   });
 }
 
@@ -112,14 +116,15 @@ function card(b) {
   q('.image-link').href = b.source;
   q('img').src = b.image;
   q('img').alt = b.name;
-  q('.country').textContent = [b.chain, b.country].filter(Boolean).join(' · ');
+  q('.country').textContent = b.country;
   q('.abv').textContent = b.abv ? `${b.abv}%` : '';
   q('h2').textContent = b.name;
   q('.producer').textContent = b.producer;
   q('.type').textContent = b.type;
   q('.type').hidden = !b.type;
   q('.description').textContent = b.description;
-  q('.stores').replaceChildren(...stockGroups(b.availability));
+  // Chain tabs show only which chain sells the beer; the store checkboxes still filter by branch.
+  q('.stores').replaceChildren(...(tab.chains ? [pillGroup('Fæst í', [b.chain], true)] : stockGroups(b.availability)));
   q('.price').textContent = new Intl.NumberFormat('is-IS').format(b.price) + ' kr.';
   q('.source').href = b.source;
   return node;
